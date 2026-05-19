@@ -1,0 +1,63 @@
+/* ─── Aroma & Co. Global Styles ──────────────────────────────── */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap');
+
+:root {
+  --espresso:    #120C08;
+  --latte:       #C4A882;
+  --gold:        #B8956A;
+  --cream:       #FDFBF7;
+  --cream-warm:  #F5EFE6;
+  --cream-dark:  #EDE5D8;
+  --sage:        #8A9A86;
+  --sage-dark:   #5F7A5A;
+  --sage-light:  #C4D4C0;
+  --brown:       #4A3728;
+
+  --serif-ltr: 'Cormorant Garamond', Georgia, serif;
+  --sans-ltr:  'Plus Jakarta Sans', system-ui, sans-serif;
+  --serif-rtl: 'Amiri', Georgia, serif;
+  --sans-rtl:  'IBM Plex Sans Arabic', system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--sans-ltr);
+  background: var(--cream);
+  color: var(--espresso);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[dir="rtl"] body,
+[dir="rtl"] {
+  font-family: var(--sans-rtl);
+}
+
+::selection {
+  background: rgba(196, 168, 130, 0.3);
+  color: var(--espresso);
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar        { width: 4px; height: 4px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: var(--cream-dark); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--latte); }
+
+/* ── Focus visible ── */
+:focus-visible {
+  outline: 2px solid var(--latte);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
